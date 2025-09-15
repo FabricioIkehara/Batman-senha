@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Senhas Bat-Pass",
+  "description": "Um aplicativo com tema do Batman para gerar senhas aleatórias e seguras. Personalize o comprimento e os tipos de caracteres para criar uma senha forte para suas necessidades.",
+  "requestFramePermissions": []
+}
